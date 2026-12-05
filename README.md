@@ -7,10 +7,11 @@ Zenda is a new open-source template for journalistic projects. Inspired by the [
 One of the interesting aspects of the DOGE Track project is how it has changed over the past few years as I have learned more and needed to track more of DOGE's activities. Originally, it was just a single YAML file with some notes for each agency. Over time, I have needed to track the activities of specific people and their access to systems and changing positions at various agencies. For a long time, I simply relied on making edits to the YAML, building them out like I might add more rooms to a house over time. Eventually though, I needed it to be more consistent if I wanted to do things like build a website, so I added schemas and scripts for validating the data. It's still a very highly bespoke project, but it makes me wonder if it would be a good start for something more generally useful.
 
 This project Github repo that can be used as a template for people who want to make their own projects to collect data that is difficult to obtain, usually because the government doesn't want you to have it. Specifically, I expect that this project will contain the following components:
-1. A structure for schema and data similar to [DOGE track's](https://github.com/harrisj/doge_track/tree/main/data), but generalizable to define entities and their relationships.
+1. A structure for schema and data similar to [DOGE track's data](https://github.com/harrisj/doge_track/tree/main/data), but generalizable to define entities and their relationships.
 2. A collection of standardized representations/types for dealing with fuzzy data. For instance, the [EDTF](https://www.loc.gov/standards/datetime/) format for fuzzy dates or `span` that might capture a person's time at a specific organization, etc.
-3. An opinionated information design on how to collect data, that prioritizes sourcing and estimations of confidence. The ultimate goal is a database, but the database should not be forcing the structure of the data. Rather, users should be able to use YAML as their source of truth and load the data from there.
-4. A collection of LLM skills for working with the data and curating data
+3. An opinionated information design on how to collect data, that prioritizes sourcing and estimations of confidence. The idea is to provide a series of best practices on how to represent and track fuzzy data over time.
+4. The ultimate goal is a database, but the database should not be forcing the structure of the data. Rather, users should be able to use YAML as their source of truth and load the data from there.
+5. A collection of LLM skills for working with the data and curating data
 
 ## Why The Name?
 

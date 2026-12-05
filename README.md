@@ -54,6 +54,10 @@ There are also places where LLM usage will never be allowed or supported. Rememb
 
 **LLM Disclosure:** I do expect to use a local LLM stack as part of my coding on this project, especially where it can help with stuff that is just too tedious but that I can check its work (eg, creating tests). I will not use it for making architectural decisions or writing content for people (as this README.md makes obvious). Agents may create additional files for agents to read, but these will be suitable named or annotated.
 
+## Organizational Details
+
+DOGE Track has always been a one-man show; while I'm proud of its successes, that also explains many of its flaws and limitations. I should not do this one alone, so ideally we can make this a more formal open-source project. If some or all of this resonates with you, get it touch with me at mail@jacobharr.is
+
 ## Technical Details
 
 ### Fuzzy Types

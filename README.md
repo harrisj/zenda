@@ -14,6 +14,8 @@ This project Github repo that can be used as a template for people who want to m
 
 ## Why The Name?
 
+I've been obsessed with the idea of fuzzy data for a long time. Much like the government forms that existed before computers, databases and programming languages assume a messy world can be reduced to exact values -- a boolean is true or false or a date is always a month, day and year. But what if the boolean could also be a _maybe_ or a _reportedly true_? I wrote an essay in 2015 about [the challenges of trying to impose exact software logic on a fuzzy world](https://source.opennews.org/articles/consider-boolean/) where I explored the problems of even a simple boolean to capture information about political prisoners where the government is not sharing it. I chose to use the country of Ruritania from the [Prisoner of Zenda](https://en.wikipedia.org/wiki/The_Prisoner_of_Zenda) rather than the real location of Guantanamo Bay. Thus, Zenda as a name for this.
+
 ## What About...?
 
 There are some good questions is if I'm just reinventing some things that already exist?
